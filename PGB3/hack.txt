@@ -1,0 +1,15 @@
+Easy Trick to Remember Java RMI Program
+
+RMI always has 4 files:
+
+File	Purpose
+TaxInterface.java	Method declaration
+Tax.java	Method definition (Servant)
+TaxServer.java	Register object
+TaxClient.java	Call remote method
+Memory Hack
+
+Remember this order:
+
+I → T → S → C
+Interface → Tax → Server → Client
